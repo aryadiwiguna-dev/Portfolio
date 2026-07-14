@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
+@import "tailwindcss";
+
+:root {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", monospace;
+  --color-cream: #FBF6EC;
+  --color-ink: #14120F;
+  --color-purple: #6D28D9;
+  --color-purple-light: #A78BFA;
+  --color-lime: #C6F135;
+  --color-coral: #FF6B57;
+}
+
+@theme inline {
+  --color-cream: var(--color-cream);
+  --color-ink: var(--color-ink);
+  --color-purple: var(--color-purple);
+  --color-purple-light: var(--color-purple-light);
+  --color-lime: var(--color-lime);
+  --color-coral: var(--color-coral);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+}
+
+/* Hard offset shadow, brutalist signature */
+.shadow-brutal {
+  box-shadow: 6px 6px 0px 0px var(--color-ink);
+}
+.shadow-brutal-sm {
+  box-shadow: 4px 4px 0px 0px var(--color-ink);
+}
+.shadow-brutal-purple {
+  box-shadow: 6px 6px 0px 0px var(--color-purple);
+}
+
+.border-ink {
+  border-color: var(--color-ink);
+}
+
+::selection {
+  background: var(--color-purple);
+  color: var(--color-cream);
+}
+
+/* custom cursor dot follower target */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
